@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Rock Paper Scissors</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <script src="https://cdn.jsdelivr.net/npm/js-confetti@latest/dist/js-confetti.browser.js"></script>
+</head>
+
+<body>
+
+    <div class="game-container">
+
+        <h1>Rock Paper Scissors</h1>
+        <p class="subtitle">Choose your move and beat the AI!</p>
+
+        <div class="score-container">
+
+            <div class="score-card">
+                <h2>You</h2>
+                <p id="u_s">0</p>
+            </div>
+
+            <div class="score-card">
+                <h2>AI</h2>
+                <p id="ai_s">0</p>
+            </div>
+
+        </div>
+
+        <h3 class="choose-text">Make Your Move</h3>
+
+        <div id="choices">
+
+            <button class="choice" onclick="play('rock')">
+                🪨
+                <span>Rock</span>
+            </button>
+
+            <button class="choice" onclick="play('paper')">
+                📄
+                <span>Paper</span>
+            </button>
+
+            <button class="choice" onclick="play('scissor')">
+                ✂️
+                <span>Scissors</span>
+            </button>
+
+        </div>
+
+        <div class="result-container">
+
+            <div class="moves">
+
+                <div class="move-card">
+                    <h3>Your Choice</h3>
+                    <p id="user_choice">Waiting...</p>
+                </div>
+
+                <div class="move-card">
+                    <h3>AI Choice</h3>
+                    <p id="ai_choice">Waiting...</p>
+                </div>
+
+            </div>
+
+            <h2 id="result">Let's Play!</h2>
+
+        </div>
+
+        <button class="reset-btn" onclick="restart()">
+            Reset Game
+        </button>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
